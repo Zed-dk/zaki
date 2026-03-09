@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="zaki/zaki.vcxproj" Id="19f7c74e-75ca-4a8c-835f-632c78873c86" />
+</Solution>
